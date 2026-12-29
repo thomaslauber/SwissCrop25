@@ -81,7 +81,7 @@ def load_classes():
 
 def area_col(year: int) -> str:
     """Return the xlsx column name for a given year."""
-    # Columns are named e.g. '2019_Area_m2', '2021_Area_m22', '2022_Area_m23' ...
+    # Columns are named e.g. '2019_Area_m2', '2021_Area_m2', '2022_Area_m2' ...
     cols = pd.read_excel(LABEL_XLSX, sheet_name="label_sheet", nrows=0).columns.tolist()
     matches = [c for c in cols if c.startswith(str(year))]
     assert len(matches) == 1, f"Could not find unique column for {year}: {matches}"

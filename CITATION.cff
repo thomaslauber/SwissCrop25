@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use SwissCrop25, please cite the paper below."
+title: "SwissCrop25"
+type: software
+authors:
+  - given-names: Thomas
+    family-names: Lauber
+  - given-names: Mehmet Ozgur
+    family-names: Turkoglu
+  - given-names: Sélène
+    family-names: Ledain
+  - given-names: Helge
+    family-names: Aasen
+repository-code: "https://github.com/thomaslauber/SwissCrop25"
+url: "https://huggingface.co/datasets/EOA-team/SwissCrop25"
+license: MIT
+preferred-citation:
+  type: article
+  title: "SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping"
+  authors:
+    - given-names: Thomas
+      family-names: Lauber
+    - given-names: Mehmet Ozgur
+      family-names: Turkoglu
+    - given-names: Sélène
+      family-names: Ledain
+    - given-names: Helge
+      family-names: Aasen
+  year: 2026
+  journal: "arXiv preprint arXiv:2608.09497"
+  url: "https://arxiv.org/abs/2608.09497"

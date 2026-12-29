@@ -16,8 +16,8 @@ OUT_FILE = Path("/mnt/eo-nas1/eoa-share/projects/020_crop1990/SwissCrop25/result
 
 YEARS = [2019, 2020, 2021, 2022, 2023, 2024, 2025]
 AREA_COLS = {y: c for y, c in zip(YEARS, [
-    "2019_Area_m2", "2020_Area_m2", "2021_Area_m22",
-    "2022_Area_m23", "2023_Area_m24", "2024_Area_m25", "2025_Area_m26"
+    "2019_Area_m2", "2020_Area_m2", "2021_Area_m2",
+    "2022_Area_m2", "2023_Area_m2", "2024_Area_m2", "2025_Area_m2"
 ])}
 M2_TO_HA = 1e-4
 M2_TO_KM2 = 1e-6
