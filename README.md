@@ -3,7 +3,7 @@
 A national benchmark dataset and codebase for operational crop mapping in Switzerland, providing Sentinel-2 time series, daily temperature data, and parcel-level crop type labels across seven growing seasons (2019–2025).
 
 **SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping**  
-(TerraBytes II Workshop, ECCV 2026) — [[Paper]](https://arxiv.org/abs/2608.09497) [[Dataset]](https://huggingface.co/datasets/EOA-team/SwissCrop25) [[Team]](https://www.eoa-team.net/)
+(TerraBytes II Workshop, ECCV 2026) — [[Website]](https://thomaslauber.github.io/SwissCrop25/) [[Paper]](https://arxiv.org/abs/2608.09497) [[Dataset]](https://huggingface.co/datasets/EOA-team/SwissCrop25) [[Team]](https://www.eoa-team.net/)
 
 ![Dataset overview](./assets/SwissCrop25_overview.png)
 
