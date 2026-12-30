@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping</title>
+  <meta name="description" content="SwissCrop25 is an open crop mapping benchmark for Switzerland: Sentinel-2 time series, daily temperature and crop labels for seven growing seasons (2019–2025).">
+  <link rel="canonical" href="https://thomaslauber.github.io/SwissCrop25/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping">
+  <meta property="og:description" content="Sentinel-2 time series, daily temperature and crop labels for Switzerland, 2019–2025.">
+  <meta property="og:url" content="https://thomaslauber.github.io/SwissCrop25/">
+  <meta property="og:image" content="https://thomaslauber.github.io/SwissCrop25/static/images/social_preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="static/images/eoa.png">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+</head>
+<body>
+<!-- Icons: Font Awesome Free 6.5.2 (CC BY 4.0) and Academicons 1.9.4 (SIL OFL 1.1). Styling: Bulma 0.9.4 (MIT). -->
+
+<main>
+  <section class="hero title-hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop has-text-centered">
+        <h1 class="title is-1">SwissCrop25</h1>
+        <p class="subtitle is-3">A National Multi-Year Benchmark for Operational Crop Mapping</p>
+
+        <p class="is-size-5 publication-authors">
+          <a href="https://orcid.org/0000-0002-3118-432X">Thomas Lauber</a>,
+          <a href="https://orcid.org/0000-0003-1446-2778">Mehmet Ozgur Turkoglu</a>,
+          <a href="https://orcid.org/0009-0002-9321-1933">Sélène Ledain</a>,
+          <a href="https://orcid.org/0000-0003-4343-0476">Helge Aasen</a>
+        </p>
+        <p class="is-size-5">
+          <a href="https://www.eoa-team.net/">Earth Observation of Agroecosystems Team</a>, Agroscope, Switzerland
+        </p>
+        <p class="is-size-5 publication-venue">TerraBytes II Workshop, ECCV 2026</p>
+
+        <div class="publication-links">
+          <a href="https://arxiv.org/pdf/2608.09497" class="button is-rounded is-dark">
+            <span class="icon"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M0 64C0 28.7 28.7 0 64 0L224 0l0 128c0 17.7 14.3 32 32 32l128 0 0 144-208 0c-35.3 0-64 28.7-64 64l0 144-48 0c-35.3 0-64-28.7-64-64L0 64zm384 64l-128 0L256 0 384 128zM176 352l32 0c30.9 0 56 25.1 56 56s-25.1 56-56 56l-16 0 0 32c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-48 0-80c0-8.8 7.2-16 16-16zm32 80c13.3 0 24-10.7 24-24s-10.7-24-24-24l-16 0 0 48 16 0zm96-80l32 0c26.5 0 48 21.5 48 48l0 64c0 26.5-21.5 48-48 48l-32 0c-8.8 0-16-7.2-16-16l0-128c0-8.8 7.2-16 16-16zm32 128c8.8 0 16-7.2 16-16l0-64c0-8.8-7.2-16-16-16l-16 0 0 96 16 0zm80-112c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0 0 32 32 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0 0 48c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-64 0-64z"/></svg></span>
+            <span>Paper</span>
+          </a>
+          <a href="https://arxiv.org/abs/2608.09497" class="button is-rounded is-dark">
+            <span class="icon"><svg viewBox="0 0 448 512" aria-hidden="true"><g><g transform="matrix(1.5499998,0,0,-1.5499998,-123.19936,553.59966)"><path d="m 119.65,351.996 c -5.84961,0.13477 -11.1943,-3.29883 -13.502,-8.67578 -2.19629,-5.27051 -0.61914,-8.9668 4.19727,-15.8652 7.05469,-10.3799 78.8242,-96.5625 78.8242,-96.5625 l -15.8828,-14.8633 c -13.3809,-13.3779 -13.9561,-31.333 -1.50977,-43.7754 l 18.4922,-17.6133 -51.5977,-63.377 c -4.00586,-4.26758 -6.48535,-11.7559 -4.24805,-17.1309 2.27832,-5.53613 7.69727,-9.12891 13.6836,-9.07031 3.83398,0.0957 7.43262,1.87402 9.83789,4.86133 l 61.3691,57.0566 94.5762,-90.0703 c 3.19434,-3.08398 7.44336,-4.83984 11.8828,-4.91016 1.60449,0.0039 3.19824,0.245117 4.73242,0.714844 5.7793,1.80566 10.249,6.41797 11.8711,12.252 1.2998,5.47363 -0.27637,11.2334 -4.18164,15.2832 l -83.0859,100.011996 14.8789,13.834 c 11.0957,10.0029 11.1543,27.3906 0.12695,37.4688 l -16.2949,15.6309 56.2559,66.4434 0.0742,0.0859 0.0664,0.0899 c 5.02734,6.53125 7.43164,11.5615 4.83984,17.9395 -3.13379,5.96875 -8.69727,10.29 -15.2559,11.8516 -0.67676,0.0908 -1.35938,0.13574 -2.04297,0.13671 l -0.004,-0.0117 c -4.42871,-0.27051 -8.61035,-2.13086 -11.7754,-5.24023 l -0.13086,-0.10743 -0.12304,-0.11132 -65.207,-59.127 -89.8965,86.2402 c 0,0 -5.33398,6.47754 -10.9707,6.61133 z m 178.104,-33.041 c 0.47852,-0.002 0.95703,-0.0332 1.43164,-0.0957 4.84277,-1.33301 8.95605,-4.54004 11.4316,-8.91016 1.44922,-3.5625 1.00293,-6.45703 -4.19727,-13.2148 l -56.0586,-66.2188 -26.375,25.3027 64.9551,58.9062 c 2.33887,2.41504 5.46484,3.91113 8.8125,4.2168 v 0.0137 z M 192.436,227.402 334.446,57.244 c 2.78711,-3.48926 4.5293,-6.97949 3.3418,-10.9121 -1.16113,-4.30273 -4.43457,-7.71777 -8.68555,-9.05664 -1.08105,-0.333984 -2.20508,-0.503906 -3.33594,-0.505859 -3.20801,0.07617 -6.26953,1.35645 -8.57617,3.58789 l -142.033,135.284999 c -11.1719,11.1719 -9.48242,26.0195 1.39258,36.8945 z"></path></g></g></svg></span>
+            <span>arXiv</span>
+          </a>
+          <a href="https://github.com/thomaslauber/SwissCrop25" class="button is-rounded is-dark">
+            <span class="icon"><svg viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+            <span>Code</span>
+          </a>
+          <a href="https://huggingface.co/datasets/EOA-team/SwissCrop25" class="button is-rounded is-dark">
+            <span class="icon"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 80v48c0 44.2-100.3 80-224 80S0 172.2 0 128V80C0 35.8 100.3 0 224 0S448 35.8 448 80zM393.2 214.7c20.8-7.4 39.9-16.9 54.8-28.6V288c0 44.2-100.3 80-224 80S0 332.2 0 288V186.1c14.9 11.8 34 21.2 54.8 28.6C99.7 230.7 159.5 240 224 240s124.3-9.3 169.2-25.3zM0 346.1c14.9 11.8 34 21.2 54.8 28.6C99.7 390.7 159.5 400 224 400s124.3-9.3 169.2-25.3c20.8-7.4 39.9-16.9 54.8-28.6V432c0 44.2-100.3 80-224 80S0 476.2 0 432V346.1z"/></svg></span>
+            <span>Dataset</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <figure>
+          <img src="static/images/overview.webp" width="2200" height="978"
+               alt="Overview of SwissCrop25: yearly coverage maps of Switzerland from 2019 to 2025, a Sentinel-2 image time series, the matching crop and land cover label map, and cumulative growing degree days from January to December.">
+          <figcaption>Figure from Lauber et al., ECCV 2026 Workshops, Springer.</figcaption>
+        </figure>
+        <p class="subtitle is-5 has-text-centered teaser-summary">
+          SwissCrop25 combines Sentinel-2 time series, daily temperature and crop labels
+          for seven growing seasons in Switzerland, to evaluate how well
+          crop mapping models generalise to unseen years.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section is-shaded" id="introduction">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Introduction</h2>
+      <div class="content is-medium">
+        <p>
+          SwissCrop25 is a national benchmark for crop type mapping from satellite image time
+          series. It covers Switzerland over seven growing seasons (2019–2025) and pairs
+          Sentinel-2 imagery with daily temperature data and parcel-based crop labels. Its
+          leave-one-year-out protocol evaluates each model on a complete season excluded from
+          training, measuring how well it generalises to new weather conditions and crop
+          development.
+        </p>
+        <p>
+          The 73 crop classes range from widespread crops to rare ones and distinguish meadows and
+          pastures by management intensity. Five land cover classes, including forest, water and
+          built-up areas, allow cropland delineation and crop classification to be evaluated
+          together. We provide results for three model families: <span style="white-space: nowrap">U-TAE</span>, TSViT and the Earth
+          observation foundation model Galileo. TSViT and <span style="white-space: nowrap">U-TAE</span> reach similar overall accuracy, but
+          TSViT performs considerably better on rare crops.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="dataset">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Dataset</h2>
+
+      <dl class="key-numbers">
+        <div><dt>growing seasons, <span style="white-space: nowrap">2019–2025</span></dt><dd>7</dd></div>
+        <div><dt>all of Switzerland</dt><dd>41,285 km²</dd></div>
+        <div><dt>crop + land cover classes</dt><dd>73 + 5</dd></div>
+        <div><dt>image cubes</dt><dd>163,185</dd></div>
+        <div><dt>labelled parcel-years</dt><dd>12.6 million</dd></div>
+      </dl>
+
+      <h3 class="title is-4">Contents of each image cube</h3>
+      <p class="subtitle is-6">One place, one year, 128 × 128 pixels at 10 m</p>
+      <table class="table is-fullwidth">
+        <tbody>
+          <tr>
+            <th scope="row">Images</th>
+            <td>Sentinel-2 time series with 10 bands, plus two cloud masks</td>
+          </tr>
+          <tr>
+            <th scope="row">Labels</th>
+            <td>Crop and land cover classes from the farmers' official declarations and the swissTLM3D landscape model</td>
+          </tr>
+          <tr>
+            <th scope="row">Temperature</th>
+            <td>Daily growing degree days, accumulated from 1 January</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="title is-4">Notes</h3>
+      <div class="content">
+        <ul>
+          <li>Coverage is incomplete in 2019 (nine cantons excluded) and 2020 (three excluded). From 2021 onward, all cantons are included.</li>
+          <li>Labels represent the main crop declared for the season and may differ from the crop finally harvested, for example silage versus grain maize.</li>
+          <li>All classes are also mapped to HCAT4, the crop taxonomy used by EuroCrops.</li>
+          <li>The full dataset is 4.7 TB uncompressed and is released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section is-shaded" id="benchmark">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Benchmark</h2>
+      <div class="content">
+        <p>
+          Each model is evaluated five times, each time on a complete year excluded from training.
+          The year before the test year is used for validation and all remaining years for training.
+        </p>
+      </div>
+      <div class="table-container">
+        <table class="table is-fullwidth">
+          <thead>
+            <tr><th scope="col">Split</th><th scope="col">Test</th><th scope="col">Validation</th><th scope="col">Training</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">S1</th><td>2021</td><td>2020</td><td>2019, 2022–2025</td></tr>
+            <tr><th scope="row">S2</th><td>2022</td><td>2021</td><td>2019–2020, 2023–2025</td></tr>
+            <tr><th scope="row">S3</th><td>2023</td><td>2022</td><td>2019–2021, 2024–2025</td></tr>
+            <tr><th scope="row">S4</th><td>2024</td><td>2023</td><td>2019–2022, 2025</td></tr>
+            <tr><th scope="row">S5</th><td>2025</td><td>2024</td><td>2019–2023</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="content">
+        <p>
+          Models are trained on 70 classes: 65 crops and five land cover types. Eight crop labels
+          are excluded from the benchmark. Scores are computed over the 65 crop classes only.
+        </p>
+      </div>
+
+      <h3 class="title is-4" id="leaderboard">Leaderboard</h3>
+      <div class="buttons" role="group" aria-label="Test year">
+        <button type="button" class="button is-small is-rounded is-dark" data-show="mean" aria-pressed="true">Mean</button>
+        <button type="button" class="button is-small is-rounded" data-show="2021" aria-pressed="false">2021</button>
+        <button type="button" class="button is-small is-rounded" data-show="2022" aria-pressed="false">2022</button>
+        <button type="button" class="button is-small is-rounded" data-show="2023" aria-pressed="false">2023</button>
+        <button type="button" class="button is-small is-rounded" data-show="2024" aria-pressed="false">2024</button>
+        <button type="button" class="button is-small is-rounded" data-show="2025" aria-pressed="false">2025</button>
+      </div>
+      <div class="table-container">
+        <table class="table is-fullwidth leaderboard">
+          <thead>
+            <tr><th scope="col">Model</th><th scope="col">mIoU</th><th scope="col">mF1</th><th scope="col">OA</th><th scope="col">GIoU</th><th scope="col">Source</th></tr>
+          </thead>
+          <!-- leaderboard:start -->
+          <tbody data-view="mean">
+            <tr><th scope="row">TSViT</th><td><strong>48.1 ± 2.7</strong></td><td><strong>60.7 ± 2.5</strong></td><td>77.1 ± 1.2</td><td>62.7 ± 1.6</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>35.8 ± 2.3</td><td>45.7 ± 2.4</td><td><strong>77.7 ± 1.5</strong></td><td><strong>63.5 ± 2.0</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>30.4 ± 2.2</td><td>41.1 ± 2.5</td><td>72.9 ± 1.3</td><td>57.4 ± 1.6</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <tbody data-view="2021" hidden>
+            <tr><th scope="row">TSViT</th><td><strong>46.6</strong></td><td><strong>58.9</strong></td><td>76.9</td><td>62.5</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>36.5</td><td>46.5</td><td><strong>77.4</strong></td><td><strong>63.1</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>30.5</td><td>41.3</td><td>73.0</td><td>57.5</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <tbody data-view="2022" hidden>
+            <tr><th scope="row">TSViT</th><td><strong>50.0</strong></td><td><strong>62.8</strong></td><td>78.7</td><td>64.9</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>37.6</td><td>47.4</td><td><strong>79.2</strong></td><td><strong>65.5</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>31.3</td><td>42.2</td><td>73.8</td><td>58.5</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <tbody data-view="2023" hidden>
+            <tr><th scope="row">TSViT</th><td><strong>47.9</strong></td><td><strong>60.6</strong></td><td>77.0</td><td>62.6</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>33.7</td><td>43.1</td><td><strong>78.2</strong></td><td><strong>64.2</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>28.3</td><td>38.6</td><td>72.2</td><td>56.5</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <tbody data-view="2024" hidden>
+            <tr><th scope="row">TSViT</th><td><strong>44.6</strong></td><td><strong>57.7</strong></td><td><strong>75.3</strong></td><td><strong>60.4</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>33.2</td><td>43.2</td><td><strong>75.3</strong></td><td><strong>60.4</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>28.3</td><td>38.9</td><td>71.0</td><td>55.1</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <tbody data-view="2025" hidden>
+            <tr><th scope="row">TSViT</th><td><strong>51.3</strong></td><td><strong>63.6</strong></td><td>77.6</td><td>63.4</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">U-TAE</th><td>38.3</td><td>48.3</td><td><strong>78.4</strong></td><td><strong>64.4</strong></td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+            <tr><th scope="row">Galileo-nano (fine-tuned)</th><td>33.6</td><td>44.6</td><td>74.4</td><td>59.2</td><td><a href="https://arxiv.org/abs/2608.09497">Lauber et al., 2026</a></td></tr>
+          </tbody>
+          <!-- leaderboard:end -->
+        </table>
+      </div>
+      <div class="content">
+        <p>
+          All values in %. Mean: average ± standard deviation over the five test years. Models are
+          sorted by mIoU. mIoU and mF1 weight every crop class equally, so rare crops count as much
+          as common ones. OA and GIoU weight every pixel equally, so common crops dominate.
+        </p>
+        <p>
+          <strong>Add your model:</strong>
+          <a href="https://github.com/thomaslauber/SwissCrop25/issues/new">open an issue on GitHub</a>
+          with your scores for all five splits and a link to your paper or code.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="citation">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Citation</h2>
+      <div class="content">
+        <p>If you use SwissCrop25, please cite the paper:</p>
+      </div>
+      <div class="code-block">
+        <button type="button" class="button is-small copy-button" data-copy="bibtex" aria-label="Copy BibTeX">Copy</button>
+        <pre><code id="bibtex" class="language-bibtex">@misc{lauber2026swisscrop25nationalmultiyearbenchmark,
+  title         = {SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping},
+  author        = {Thomas Lauber and Mehmet Ozgur Turkoglu and Sélène Ledain and Helge Aasen},
+  year          = {2026},
+  eprint        = {2608.09497},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2608.09497}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container is-max-desktop">
+    <div class="logos">
+      <a href="https://www.eoa-team.net/"><img src="static/images/eoa_text.png" alt="Earth Observation of Agroecosystems Team"></a>
+      <a href="https://www.agroscope.admin.ch/"><img src="static/images/agroscope.png" alt="Agroscope"></a>
+    </div>
+    <div class="footer-text">
+      <p>
+        <a href="https://github.com/thomaslauber/SwissCrop25/issues">Questions and issues</a>
+      </p>
+      <p>
+        Contains modified Copernicus Sentinel-2 data 2019–2025 and data from MeteoSwiss, swisstopo
+        and the Swiss cantons
+        (<a href="https://huggingface.co/datasets/EOA-team/SwissCrop25#attribution">full attribution</a>).
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="static/js/index.js"></script>
+</body>
+</html>
