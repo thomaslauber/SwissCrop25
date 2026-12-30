@@ -5,16 +5,115 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping</title>
   <meta name="description" content="SwissCrop25 is an open crop mapping benchmark for Switzerland: Sentinel-2 time series, daily temperature and crop labels for seven growing seasons (2019–2025).">
-  <link rel="canonical" href="https://thomaslauber.github.io/SwissCrop25/">
+  <link rel="canonical" href="https://thomaslauber.com/SwissCrop25/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping">
   <meta property="og:description" content="Sentinel-2 time series, daily temperature and crop labels for Switzerland, 2019–2025.">
-  <meta property="og:url" content="https://thomaslauber.github.io/SwissCrop25/">
-  <meta property="og:image" content="https://thomaslauber.github.io/SwissCrop25/static/images/social_preview.png">
+  <meta property="og:url" content="https://thomaslauber.com/SwissCrop25/">
+  <meta property="og:image" content="https://thomaslauber.com/SwissCrop25/static/images/social_preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="static/images/eoa.png">
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "SwissCrop25",
+  "alternateName": "SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping",
+  "description": "National benchmark dataset for crop type mapping in Switzerland. It combines Sentinel-2 image time series, daily temperature data and parcel-based crop labels for seven growing seasons (2019–2025), with 73 crop classes and 5 land cover classes in 163,185 image cubes. A leave-one-year-out protocol evaluates how well models generalise to unseen years.",
+  "url": "https://thomaslauber.com/SwissCrop25/",
+  "sameAs": "https://huggingface.co/datasets/EOA-team/SwissCrop25",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Thomas Lauber",
+      "sameAs": "https://orcid.org/0000-0002-3118-432X",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Agroscope"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Mehmet Ozgur Turkoglu",
+      "sameAs": "https://orcid.org/0000-0003-1446-2778",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Agroscope"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Sélène Ledain",
+      "sameAs": "https://orcid.org/0009-0002-9321-1933",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Agroscope"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Helge Aasen",
+      "sameAs": "https://orcid.org/0000-0003-4343-0476",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Agroscope"
+      }
+    }
+  ],
+  "temporalCoverage": "2019/2025",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Switzerland"
+  },
+  "keywords": [
+    "crop type mapping",
+    "Sentinel-2",
+    "satellite image time series",
+    "Earth observation",
+    "remote sensing",
+    "agriculture",
+    "benchmark",
+    "semantic segmentation",
+    "Switzerland"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "SwissCrop25 on Hugging Face",
+      "contentUrl": "https://huggingface.co/datasets/EOA-team/SwissCrop25",
+      "encodingFormat": "application/x-tar"
+    }
+  ],
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": "SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Thomas Lauber"
+      },
+      {
+        "@type": "Person",
+        "name": "Mehmet Ozgur Turkoglu"
+      },
+      {
+        "@type": "Person",
+        "name": "Sélène Ledain"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Aasen"
+      }
+    ],
+    "datePublished": "2026",
+    "url": "https://arxiv.org/abs/2608.09497"
+  }
+}
+  </script>
 </head>
 <body>
 <!-- Icons: Font Awesome Free 6.5.2 (CC BY 4.0) and Academicons 1.9.4 (SIL OFL 1.1). Styling: Bulma 0.9.4 (MIT). -->
