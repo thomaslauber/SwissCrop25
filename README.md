@@ -187,9 +187,6 @@ If you use SwissCrop25, please cite the paper:
 }
 ```
 
-To state exactly which version of the dataset you used, you can also give its DOI:
-[10.57967/hf/12868](https://doi.org/10.57967/hf/12868) (Hugging Face revision `e778126`).
-
 ---
 
 ## License

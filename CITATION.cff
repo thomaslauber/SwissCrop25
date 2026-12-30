@@ -14,10 +14,6 @@ authors:
 repository-code: "https://github.com/thomaslauber/SwissCrop25"
 url: "https://huggingface.co/datasets/EOA-team/SwissCrop25"
 license: MIT
-identifiers:
-  - type: doi
-    value: 10.57967/hf/12868
-    description: "SwissCrop25 dataset on Hugging Face (revision e778126)"
 preferred-citation:
   type: article
   title: "SwissCrop25: A National Multi-Year Benchmark for Operational Crop Mapping"
